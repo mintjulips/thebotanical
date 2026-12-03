@@ -28,6 +28,14 @@ There are no right or wrong answers. This is a garden, not a test.
 
 The Botanical is an experiment in personality, nature, and self-discovery.
 
+### The Taxonomy & Methodology
+
+There are over 100 plants from spices to fragances to the unusual and distinctive. Every plant has character traits, climate needs, and unique defense mechanisms. Every plant is tagged with a brief description of the soil, water, and sun conditions that nourishes them. The Nourishment Tags are matched to your interests, connected to common personality test results, and given a score. The backend uses tables and spreadsheets that are based on metaphors and fiction.
+
+If you like walking tours or football, you may get a plant that needs adequate space to thrive. If you enjoying visiting museums, collecting sneakers, or investments & finance, you likely need acidic, well-drained soil to grow.
+
+### The Question
+
 What if we described people the way we describe plants? Not by ranking them, but by understanding the conditions in which they flourish.
 
 ### Welcome to the Botanical
